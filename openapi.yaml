@@ -62,7 +62,9 @@ paths:
               properties:
                 url:
                   type: string
-                  description: The URL of the web page to get the title of
+                  description: >-
+                    The URL of the web page to get the title of; without a
+                    scheme, https:// is assumed
               required:
                 - url
 components:
