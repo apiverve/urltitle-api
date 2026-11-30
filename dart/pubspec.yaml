@@ -1,0 +1,16 @@
+name: apiverve_urltitle
+description: "URL Title fetches the HTML title tag of any web page in real time from a target URL. Paid plans also retrieve an array of every H1 heading tag found on the page."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/urltitle?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/urltitle-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
