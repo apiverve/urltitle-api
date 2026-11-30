@@ -11,7 +11,7 @@ namespace APIVerve.API.URLTitle
     public class URLTitleQueryOptions
     {
         /// <summary>
-        /// The URL of the web page to get the title of
+        /// The URL of the web page to get the title of; without a scheme, https:// is assumed
         /// </summary>
         [JsonProperty("url")]
         public string Url { get; set; }
